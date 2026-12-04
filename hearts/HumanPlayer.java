@@ -3,11 +3,26 @@ package hearts;
 import java.util.List;
 import java.util.Scanner;
 
+/**
+ * A human player. When the game has a window, the human clicks cards in it;
+ * otherwise they type choices at the console.
+ */
 public class HumanPlayer implements Player {
     private Scanner scan;
+    private GUI gui;
+    private int seat;
 
-    public HumanPlayer() {
-        scan = new Scanner(System.in);
+    /** Called by the Engine so this player can choose cards by clicking. */
+    void useGUI(GUI gui, int seat) {
+        this.gui = gui;
+        this.seat = seat;
+    }
+
+    private Scanner scanner() {
+        if (scan == null) {
+            scan = new Scanner(System.in);
+        }
+        return scan;
     }
 
     private void printHand(List<Card> hand) {
@@ -17,6 +32,10 @@ public class HumanPlayer implements Player {
     }
 
     public Card play(GameState s, List<Card> hand) {
+        if (gui != null) {
+            return gui.choosePlay(seat, s);
+        }
+        Scanner scan = scanner();
         printHand(hand);
         System.out.println("Choose a card (# in hand): ");
         int index = scan.nextInt();
@@ -29,6 +48,10 @@ public class HumanPlayer implements Player {
     }
 
     public Card[] pass(GameState s, List<Card> hand) {
+        if (gui != null) {
+            return gui.choosePass(seat);
+        }
+        Scanner scan = scanner();
         printHand(hand);
         System.out.println("Choose first card to pass(# in hand): ");
         int firstIndex = scan.nextInt();

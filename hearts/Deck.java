@@ -6,13 +6,21 @@ import java.util.Random;
 /**
  * A deck of playing cards. A new deck has all 52 cards, shuffled.
  */
-public class Deck {
+public final class Deck {
     private ArrayList<Card> cards;
     private Random random;
 
     public Deck() {
+        this(new Random());
+    }
+
+    /**
+     * Creates a deck shuffled with the given random number generator, so
+     * that the same seed always produces the same deals.
+     */
+    public Deck(Random random) {
         cards = new ArrayList<Card>();
-        random = new Random();
+        this.random = random;
         shuffle();
     }
 

@@ -1,0 +1,11 @@
+rank,player,matches,wins,win_percent,average_place,points_per_round,moons,late_moves,slowest_ms,disqualifications,total_points,total_rounds
+1,QueenDodgerPlayer,504,269.0,53.37,1.600,4.045,26,0,87.1,0,18505,4575
+2,Nyanyona,504,253.0,50.20,1.760,4.572,21,0,42.6,0,21614,4727
+3,McGuirePlayer,504,199.0,39.48,1.897,4.906,14,0,3.3,0,23314,4752
+4,HeartsBreaker,504,176.8,35.09,2.024,5.248,4,0,3.3,0,24732,4713
+5,HamzaPlayer,504,149.0,29.56,2.065,5.289,17,0,3.7,0,25085,4743
+6,NeelPlayer,504,125.3,24.87,2.382,6.151,22,0,2.4,0,29795,4844
+7,NotSoIntelligentPlayer,504,60.0,11.90,2.692,6.978,27,0,3.0,0,33252,4765
+8,RakshaPlayer,504,12.3,2.45,3.361,9.579,41,0,3.6,0,44464,4642
+9,Mansurplayer,504,9.0,1.79,3.503,10.001,33,0,2.0,0,46546,4654
+10,PeytonPlayer2,504,6.5,1.29,3.715,11.674,66,0,2.1,0,50725,4345
